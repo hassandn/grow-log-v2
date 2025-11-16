@@ -1,0 +1,37 @@
+# Django Core
+Django==4.2.7
+
+# Environment variables
+python-decouple==3.8
+
+# Database (PostgreSQL - برای تولید)
+psycopg2-binary==2.9.9
+
+# WSGI Server (برای production)
+gunicorn==21.2.0
+
+# REST Framework (بعداً اضافه خواهد شد)
+# djangorestframework==3.14.0
+# djangorestframework-simplejwt==5.3.0
+
+# CORS (بعداً اضافه خواهد شد)
+# django-cors-headers==4.3.1
+
+# WebSocket (بعداً اضافه خواهد شد)
+# channels==4.0.0
+# channels-redis==4.1.0
+
+# Image processing (بعداً اضافه خواهد شد)
+# Pillow==10.1.0
+
+# Utilities (بعداً اضافه خواهد شد)
+# django-filter==23.5
+# celery==5.3.4
+# redis==5.0.1
+
+# Development tools (اختیاری)
+# django-debug-toolbar==4.2.0
+# pytest-django==4.7.0
+# black==23.11.0
+# flake8==6.1.0
+
